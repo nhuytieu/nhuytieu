@@ -1,4 +1,4 @@
-<img src="banner.webp" width="100%" alt="Như Ý, founder of Ysys. Red silk flies around the letters of her name.">
+<img src="silk.webp" width="100%" alt="Như Ý, founder of Ysys. Red silk flies around the letters of her name.">
 
 <p align="center">
 <a href="#-what-is-ysys"><img src="go-ysys.svg" height="38" alt="What is Ysys?"></a>&nbsp;

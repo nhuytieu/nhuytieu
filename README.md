@@ -1,4 +1,4 @@
-<img src="pearl.webp" width="100%" alt="Như Ý, founder of Ysys. A pearl splits open and red silk pours out.">
+<img src="banner.webp" width="100%" alt="Như Ý, founder of Ysys. Red silk flies around the letters of her name.">
 
 <p align="center">
 <a href="#-what-is-ysys"><img src="go-ysys.svg" height="38" alt="What is Ysys?"></a>&nbsp;
@@ -6,7 +6,7 @@
 <a href="#-certificates"><img src="go-certs.svg" height="38" alt="Certificates"></a>
 </p>
 
-## <img src="i-pearl.svg" width="26" alt=""> Hi, I'm Như Ý.
+## <img src="i-silk.svg" width="26" alt=""> Hi, I'm Như Ý.
 
 <img src="nhu-y.jpg" align="right" width="112" alt="Như Ý">
 
@@ -18,7 +18,7 @@ I like the moment when something that only existed in someone's head turns into 
 
 A place where anyone can design the outfit they picture in their head, have it made, and wear it. No drawing skill needed. It is in its early days, and I am building it step by step.
 
-<img src="stitch.webp" width="100%" alt="A golden needle embroiders the letter ý. Y is yourself, ý is your idea.">
+<img src="ysys.webp" width="100%" alt="Red silk spirals around the letter Ý, then becomes something you wear.">
 
 **Y** is yourself. Add one small accent and it becomes **ý**, the Vietnamese word for an idea. It is my name, too.
 

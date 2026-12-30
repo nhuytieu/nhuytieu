@@ -8,11 +8,13 @@
 
 ## <img src="i-silk.svg" width="26" alt=""> Hi, I'm Như Ý.
 
-<img src="nhu-y.jpg" align="right" width="112" alt="Như Ý">
+<img src="nhu-y.jpg" align="right" width="104" alt="Như Ý">
 
 I study Information Systems at Can Tho University, and I'm the founder of **Ysys**.
 
 I like the moment when something that only existed in someone's head turns into something you can hold. Give me a vague idea and I'll ask questions until it has a shape.
+
+<br clear="right">
 
 ## <img src="i-dress.svg" width="26" alt=""> What is Ysys?
 
